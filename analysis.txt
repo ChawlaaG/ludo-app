@@ -1,0 +1,22 @@
+Analyzing ludo_app...                                           
+
+  error - Undefined name 'LudoRules' - lib\game\game_state.dart:23:54 - undefined_identifier
+  error - Undefined name 'LudoRules' - lib\game\game_state.dart:49:10 - undefined_identifier
+  error - Undefined name 'LudoRules' - lib\game\game_state.dart:51:22 - undefined_identifier
+warning - The value of the local variable 'startPos' isn't used - lib\game\ludo_rules.dart:14:9 - unused_local_variable
+  error - Undefined name 'startPositions' - lib\game\ludo_rules.dart:14:20 - undefined_identifier
+warning - The value of the local variable 'currentPos' isn't used - lib\game\ludo_rules.dart:15:9 - unused_local_variable
+  error - Undefined name 'startPositions' - lib\game\ludo_rules.dart:30:20 - undefined_identifier
+  error - A value of type 'double' can't be returned from the method 'getBoardPosition' because it has a return type of 'int' - lib\game\ludo_rules.dart:31:12 - return_of_invalid_type
+  error - Undefined name 'pathLength' - lib\game\ludo_rules.dart:31:42 - undefined_identifier
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\ui\theme\app_theme.dart:15:9 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\dice_widget.dart:30:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\game_board.dart:18:35 - deprecated_member_use
+warning - The value of the local variable 'strokePaint' isn't used - lib\ui\widgets\ludo_board_painter.dart:9:17 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\ludo_board_painter.dart:32:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\ludo_board_painter.dart:131:49 - deprecated_member_use
+warning - The value of the local variable 'l' isn't used - lib\ui\widgets\ludo_board_painter.dart:136:13 - unused_local_variable
+warning - The value of the local variable 't' isn't used - lib\ui\widgets\ludo_board_painter.dart:137:13 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\token_widget.dart:51:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\token_widget.dart:57:33 - deprecated_member_use
+

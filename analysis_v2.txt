@@ -1,0 +1,23 @@
+Analyzing ludo_app...                                           
+
+warning - The value of the field '_player' isn't used - lib\core\audio_manager.dart:4:28 - unused_field
+warning - The value of the local variable 'startPos' isn't used - lib\game\ludo_rules.dart:28:9 - unused_local_variable
+warning - The value of the local variable 'currentPos' isn't used - lib\game\ludo_rules.dart:29:9 - unused_local_variable
+warning - Unused import: 'package:ludo_app/ui/screens/game_screen.dart' - lib\main.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\screens\game_over_screen.dart:19:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\screens\game_over_screen.dart:30:48 - deprecated_member_use
+warning - Unused import: 'package:ludo_app/ui/widgets/dice_widget.dart' - lib\ui\screens\game_screen.dart:10:8 - unused_import
+warning - The declaration '_getPlayerColor' isn't referenced - lib\ui\screens\game_screen.dart:174:9 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\screens\home_screen.dart:33:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\screens\home_screen.dart:96:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\dice_widget.dart:40:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\dice_widget.dart:65:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\game_board.dart:18:35 - deprecated_member_use
+warning - The value of the local variable 'strokePaint' isn't used - lib\ui\widgets\ludo_board_painter.dart:9:17 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\ludo_board_painter.dart:32:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\ludo_board_painter.dart:131:49 - deprecated_member_use
+warning - The value of the local variable 'l' isn't used - lib\ui\widgets\ludo_board_painter.dart:136:13 - unused_local_variable
+warning - The value of the local variable 't' isn't used - lib\ui\widgets\ludo_board_painter.dart:137:13 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\player_panel.dart:41:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\widgets\player_panel.dart:58:32 - deprecated_member_use
+
